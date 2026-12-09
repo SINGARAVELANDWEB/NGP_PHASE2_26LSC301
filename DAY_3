@@ -1,3 +1,6 @@
+1 TIME CALCULATOR
+
+
 import java.util.*;
 public class Main
 {
@@ -12,9 +15,12 @@ if(h>=0 && m>=0 && s>= 00 && h<=23 && m<=59 && s<=59){
 else{
    System.out.println("INVALID");
 }
+    sc.close();
 }
 }
 
+
+2 SWITCH CASE:-
 
 import java.util.*;
 public class Main
@@ -43,9 +49,12 @@ switch(h){
                 break;
  
 }
+sc.close();
 }
 }
 
+
+3 CALCULATOR PROGRAM
 
 import java.util.*;
 public class Main
@@ -71,6 +80,9 @@ switch(a){
             case '%':
                 System.out.println(h%f);
                 break;
+case '^':
+                System.out.println(Math.pow(h,f));
+                break;
             default:
                 System.out.println("INVALID CHOICE");
                 break;
@@ -80,6 +92,7 @@ switch(a){
 }
 
 
+4 GETTING STARTING AND ENDING RANFGE FROM THE USER:-
 
 import java.util.*;
 public class Main
@@ -96,6 +109,7 @@ sc.close();
 }
 
 
+5 FINDING THE FACTORS FOR THE GIVEN NUMBER
 
 import java.util.*;
 public class Main
@@ -103,7 +117,6 @@ public class Main
 public static void main(String[] args) {
 Scanner sc =new Scanner(System.in);
 int h = sc.nextInt();
-// int f = sc.nextInt();
 for(int i =1;i<=h;i++){
    if(h%i==0){
        System.out.println(i);
@@ -114,7 +127,24 @@ sc.close();
 }
 
 
+6 FACTORIAL OF THE GIVEN NUMBER
 
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc =new Scanner(System.in);
+int h = sc.nextInt();
+        int fact = 1;
+for(int i = 1;i<=h;i++){
+   fact*=i;
+}
+System.out.println(fact);
+sc.close();
+}
+}
+
+7 GETTNG THE INPUT VALUE FOR MULTUPLYING THE TWO NUMBER GETIING ONE NUMBER FOR RANGE AND OTHER FOR CONSTENT MULTIPLICATION
 
 import java.util.*;
 public class Main
@@ -129,6 +159,10 @@ for(int i = 1;i<=h;i++){
 sc.close();
 }
 }
+
+
+8 GETTNG THE INPUT VALUE FOR MULTUPLYING THE TWO NUMBER GETIING ONE NUMBER FOR RANGE AND OTHER FOR CONSTENT MULTIPLICATION
+ MLITPLY THE NUMBE WITHOUT USING THE OPERATOR "*"
 
 
 import java.util.*;
@@ -150,6 +184,8 @@ sc.close();
 }
 
 
+9 COUNTING THE NUMBER OF DIGITS IN A GIVE NUMBER
+
 import java.util.*;
 public class Main
 {
@@ -160,6 +196,73 @@ int h = sc.nextInt();
         while(h!=0){
             h=h/10;
             count++;
+        }
+System.out.println(count);
+sc.close();
+}
+}
+
+10 SUM OF THE DIGITS IN A NUMBER
+
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc =new Scanner(System.in);
+int h = sc.nextInt();
+        int c;
+        int u=0;
+        while(h!=0){
+            c = h%10;
+            u+=c;
+            h=h/10;
+        }
+System.out.println(u);
+sc.close();
+}
+}
+
+
+11 REVERSE OF THE GIVEN NUMBER
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc =new Scanner(System.in);
+int h = sc.nextInt();
+        int c;
+        int u=0;
+        while(h!=0){
+            c = h%10;
+            u=u*10 + c;
+            h=h/10;
+        }
+System.out.println(u);
+sc.close();
+}
+}
+
+12 OCCURENCE OF A SPECIFIC NUMBER
+
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc =new Scanner(System.in);
+int h = sc.nextInt();
+        int c;
+        int m=sc.nextInt();
+        int u=0;
+        int count=0;
+        while(h!=0){
+            c = h%10;
+            if(c==m){
+                count+=1;
+            }
+            h=h/10;
         }
 System.out.println(count);
 sc.close();
